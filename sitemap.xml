@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://odishaartistdna.github.io/</loc>
+  </url>
+  <url>
+    <loc>https://odishaartistdna.github.io/photos.html</loc>
+    <image:image><image:loc>https://odishaartistdna.github.io/sudhansu-behera-founder-odisha-artist-dna.jpg</image:loc></image:image>
+    <image:image><image:loc>https://odishaartistdna.github.io/sudhansu-behera-odisha-artist-dna-01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://odishaartistdna.github.io/sudhansu-behera-odisha-artist-dna-02.jpg</image:loc></image:image>
+    <image:image><image:loc>https://odishaartistdna.github.io/sudhansu-behera-odisha-artist-dna-03.jpg</image:loc></image:image>
+    <image:image><image:loc>https://odishaartistdna.github.io/sudhansu-behera-odisha-artist-dna-04.jpg</image:loc></image:image>
+    <image:image><image:loc>https://odishaartistdna.github.io/sudhansu-behera-odisha-artist-dna-05.jpg</image:loc></image:image>
+    <image:image><image:loc>https://odishaartistdna.github.io/sudhansu-behera-odisha-artist-dna-06.jpg</image:loc></image:image>
+    <image:image><image:loc>https://odishaartistdna.github.io/sudhansu-behera-odisha-artist-dna-07.jpg</image:loc></image:image>
+    <image:image><image:loc>https://odishaartistdna.github.io/sudhansu-behera-odisha-artist-dna-08.jpg</image:loc></image:image>
+    <image:image><image:loc>https://odishaartistdna.github.io/sudhansu-behera-odisha-artist-dna-09.jpg</image:loc></image:image>
+    <image:image><image:loc>https://odishaartistdna.github.io/sudhansu-behera-odisha-artist-dna-10.jpg</image:loc></image:image>
+    <image:image><image:loc>https://odishaartistdna.github.io/sudhansu-behera-odisha-artist-dna-11.jpg</image:loc></image:image>
+    <image:image><image:loc>https://odishaartistdna.github.io/sudhansu-behera-odisha-artist-dna-12.jpg</image:loc></image:image>
+    <image:image><image:loc>https://odishaartistdna.github.io/odisha-artist-dna-friends-01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://odishaartistdna.github.io/odisha-artist-dna-friends-02.jpg</image:loc></image:image>
+    <image:image><image:loc>https://odishaartistdna.github.io/odisha-artist-dna-friends-03.jpg</image:loc></image:image>
+    <image:image><image:loc>https://odishaartistdna.github.io/odisha-artist-dna-friends-04.jpg</image:loc></image:image>
+    <image:image><image:loc>https://odishaartistdna.github.io/odisha-artist-dna-friends-05.jpg</image:loc></image:image>
+    <image:image><image:loc>https://odishaartistdna.github.io/odisha-artist-dna-friends-06.jpg</image:loc></image:image>
   </url>
 </urlset>
